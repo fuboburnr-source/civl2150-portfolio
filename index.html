@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Davi Rastoldo’s CIVL 2150 Civil Engineering Graphics portfolio.">
+  <title>Davi Rastoldo | CAD Portfolio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #152b3f;
+      background: #edf2f6;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: inherit; text-underline-offset: .25em; }
+    a:focus-visible { outline: 3px solid #1b82ac; outline-offset: 5px; }
+    .wrap { width: min(92%, 76rem); margin-inline: auto; }
+    header { color: #f5f8fc; background: #14283c; }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: .75rem 1.75rem;
+      align-items: center;
+      padding-block: 1.3rem;
+      border-bottom: 1px solid #526579;
+    }
+    nav div { display: flex; flex-wrap: wrap; gap: 1.15rem; }
+    nav a { color: #d8e6f3; }
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr .85fr;
+      align-items: center;
+      gap: 2rem 3rem;
+      padding-block: clamp(2.5rem, 7vw, 5.5rem);
+    }
+    .hero p { max-width: 32rem; margin: .9rem 0 0; line-height: 1.6; }
+    .course { color: #b8dbf5; font-weight: 600; }
+    h1 { margin: .45rem 0 0; font-size: clamp(2.8rem, 7vw, 5.5rem); line-height: .98; letter-spacing: -.06em; }
+    .hero-art {
+      padding: clamp(.8rem, 2.8vw, 1.5rem);
+      border: 1px solid #526b81;
+      border-radius: .8rem;
+      background: #e8f1f8;
+    }
+    .hero-art img { width: 100%; display: block; mix-blend-mode: multiply; }
+    main { padding-bottom: 4rem; }
+    section { padding-top: 2.8rem; scroll-margin-top: 1rem; }
+    h2 { font-size: clamp(1.8rem, 4vw, 2.65rem); letter-spacing: -.045em; margin: 0 0 1.1rem; }
+    figure {
+      margin: 0 0 1.4rem;
+      padding: clamp(1rem, 2.9vw, 2.1rem);
+      border: 1px solid #c6d2de;
+      border-radius: .8rem;
+      background: #fff;
+    }
+    figure:last-child { margin-bottom: 0; }
+    figure h3 { margin: 0; font-size: clamp(1.2rem, 2.5vw, 1.8rem); letter-spacing: -.02em; }
+    figcaption p { max-width: 72ch; margin: .65rem 0 0; color: #354c60; line-height: 1.55; }
+    .assignment { font-size: .875rem; color: #425d73; font-weight: 650; margin: 0 0 .25rem; }
+    .sheet {
+      display: block;
+      margin-top: 1.15rem;
+      border: 1px solid #d7e1ea;
+      border-radius: .35rem;
+    }
+    .sheet img { display: block; width: 100%; height: auto; border-radius: inherit; }
+    .sheet:hover { border-color: #5c849e; }
+    .back { display: inline-block; margin-top: 2rem; color: #294e6c; }
+    @media (max-width: 44rem) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-art { max-width: 30rem; }
+      main { padding-bottom: 2.75rem; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <div class="wrap">
+      <nav aria-label="Portfolio">
+        <strong>Davi Rastoldo</strong>
+        <div>
+          <a href="#projects">Mini projects</a>
+          <a href="#labs">Lab drawings</a>
+        </div>
+      </nav>
+      <div class="hero">
+        <div>
+          <p class="course">CIVL 2150 · Civil Engineering Graphics</p>
+          <h1>CAD Portfolio</h1>
+          <p>I put together eight drawings I worked on this term, from dimensioned parts to cottage plans and structural details.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img src="drawings/mp1-1.webp" width="2406" height="1439" alt="">
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Mini projects</h2>
+      <figure>
+        <figcaption>
+          <p class="assignment">Mini Project 1</p>
+          <h3>Cottage side elevation</h3>
+          <p>I drew the side elevation to show the roof, siding, chimney and windows in one view. I used different line patterns to show where the siding changes direction.</p>
+        </figcaption>
+        <a class="sheet" href="drawings/mp1-1.webp" aria-label="Open the full size cottage side elevation">
+          <img src="drawings/mp1-1.webp" width="2406" height="1439" alt="Side elevation with the gabled roof, chimney, porch and siding.">
+        </a>
+      </figure>
+      <figure>
+        <figcaption>
+          <p class="assignment">Mini Project 1</p>
+          <h3>Cottage wall and roof section</h3>
+          <p>I drew a section through the cottage so I could show how the roof and walls come together. I used leader lines to call out the insulation, flashing and framing where the details get crowded.</p>
+        </figcaption>
+        <a class="sheet" href="drawings/mp1.webp" aria-label="Open the full size wall and roof section">
+          <img src="drawings/mp1.webp" width="2442" height="1376" alt="Dimensioned construction section with callouts for the roof, insulated walls and slab." loading="lazy">
+        </a>
+      </figure>
+      <figure>
+        <figcaption>
+          <p class="assignment">Mini Project 2</p>
+          <h3>Cottage ground floor plan</h3>
+          <p>I put the kitchen, dining area and living room together in one open space. I faced the main entrance toward the pond and drew a walkway connecting it to the covered porch.</p>
+        </figcaption>
+        <a class="sheet" href="drawings/mp2.webp" aria-label="Open the full size cottage ground floor plan">
+          <img src="drawings/mp2.webp" width="2569" height="1287" alt="Dimensioned cottage floor plan with rooms, porch, parking, yard and pond approach." loading="lazy">
+        </a>
+      </figure>
+    </section>
+    <section id="labs" aria-labelledby="labs-title">
+      <h2 id="labs-title">Lab drawings</h2>
+      <figure>
+        <figcaption>
+          <p class="assignment">Assignment 2</p>
+          <h3>Dimensioned profiles</h3>
+          <p>I drew two profiles and dimensioned the straight edges, angles and curves. I used matching offsets on the four triangular arms to keep their outlines consistent.</p>
+        </figcaption>
+        <a class="sheet" href="drawings/a2.webp" aria-label="Open the full size dimensioned profiles">
+          <img src="drawings/a2.webp" width="2405" height="1963" alt="Dimensioned curved profile alongside a four arm triangular profile." loading="lazy">
+        </a>
+      </figure>
+      <figure>
+        <figcaption>
+          <p class="assignment">Assignment 4</p>
+          <h3>Third angle orthographic views</h3>
+          <p>I drew the front, top and right side of the same part. I lined up the three views so the dimensions and hidden edges could be followed across the drawing.</p>
+        </figcaption>
+        <a class="sheet" href="drawings/a4.webp" aria-label="Open the full size orthographic views">
+          <img src="drawings/a4.webp" width="2404" height="2170" alt="Dimensioned front, top and right side orthographic views of a part." loading="lazy">
+        </a>
+      </figure>
+      <figure>
+        <figcaption>
+          <p class="assignment">Assignment 5</p>
+          <h3>Section through a drilled part</h3>
+          <p>I drew the right side view and Section B to B to show where the three through holes sit. I hatched the solid material in the section so the holes stand out.</p>
+        </figcaption>
+        <a class="sheet" href="drawings/a5.webp" aria-label="Open the full size drilled part section">
+          <img src="drawings/a5.webp" width="2418" height="1084" alt="Dimensioned side view and hatched section showing three through holes." loading="lazy">
+        </a>
+      </figure>
+      <figure>
+        <figcaption>
+          <p class="assignment">Assignment 6</p>
+          <h3>Reinforced concrete beam detail</h3>
+          <p>I drew Beam B1 in side elevation to show the stirrup spacing along its length. I added a cross section to show the top and bottom bars and the 40 mm concrete cover.</p>
+        </figcaption>
+        <a class="sheet" href="drawings/a6.webp" aria-label="Open the full size reinforced concrete beam detail">
+          <img src="drawings/a6.webp" width="2404" height="539" alt="Beam B1 reinforcement elevation and cross section, with bar spacing and cover notes." loading="lazy">
+        </a>
+      </figure>
+      <figure>
+        <figcaption>
+          <p class="assignment">Assignment 7</p>
+          <h3>3D wall model</h3>
+          <p>I built the walls in 3D while keeping gaps for the door and window openings. I used an angled view to show how the interior walls connect to the outside walls.</p>
+        </figcaption>
+        <a class="sheet" href="drawings/a7.webp" aria-label="Open the full size 3D wall model">
+          <img src="drawings/a7.webp" width="2306" height="1603" alt="Angled 3D view of exterior and interior walls with door and window openings." loading="lazy">
+        </a>
+      </figure>
+    </section>
+    <a class="back" href="#top">Back to top</a>
+  </main>
+</body>
+</html>
